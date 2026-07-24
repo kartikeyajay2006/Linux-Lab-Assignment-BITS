@@ -10,7 +10,7 @@
  *               - update specific records in-place without rewriting the file
  *               - close the file using close()
  *
- * Author      : Linux Lab Assignment — Question 3
+ * Author      : Kartikeya Yadav
  * Date        : 2026-07-20
  * Standard    : C11 / POSIX.1-2008
  * Compile     : gcc -Wall -Wextra -std=c11 -D_POSIX_C_SOURCE=200809L \

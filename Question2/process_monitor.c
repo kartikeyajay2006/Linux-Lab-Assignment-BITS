@@ -6,7 +6,7 @@
  *               alarm(), and sigaction() to prevent zombie processes and
  *               terminate unresponsive child processes.
  *
- * Author      : Linux Lab Assignment — Question 2
+ * Author      : Kartikeya Yadav
  * Date        : 2026-07-20
  * Standard    : C11 (POSIX.1-2008)
  * Compile     : gcc -Wall -Wextra -std=c11 process_monitor.c -o process_monitor

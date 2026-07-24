@@ -3,7 +3,7 @@
 # Script Name  : duplicate_backup.sh
 # Description  : Identifies duplicate submissions, backs up unique files,
 #                generates a summary report, and logs errors separately.
-# Author       : Linux Lab Assignment — Question 1
+# Author       : Kartikeya Yadav
 # Date         : 2026-07-20
 # Shell        : Bash 3.x+ (POSIX-compatible, works on macOS and Linux)
 # Usage        : ./duplicate_backup.sh
